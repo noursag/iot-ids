@@ -1,0 +1,7 @@
+{
+  "model": "LightGBM",
+  "macro_f1": 0.611,
+  "weighted_f1": 0.7927,
+  "benign_fpr": 0.2654,
+  "attack_recall": 0.6766
+}

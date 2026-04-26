@@ -1,0 +1,11 @@
+record,drift_warning,drifted,traffic_type
+100,"26 features drifted: ['Header_Length', 'Protocol Type', 'Time_To_Live', 'Rate', 'syn_flag_number']",True,normal
+200,"23 features drifted: ['Header_Length', 'Protocol Type', 'Time_To_Live', 'Rate', 'syn_flag_number']",True,normal
+300,"26 features drifted: ['Header_Length', 'Protocol Type', 'Time_To_Live', 'Rate', 'syn_flag_number']",True,normal
+400,"22 features drifted: ['Header_Length', 'Protocol Type', 'Time_To_Live', 'Rate', 'psh_flag_number']",True,normal
+500,"22 features drifted: ['Header_Length', 'Protocol Type', 'Time_To_Live', 'Rate', 'psh_flag_number']",True,normal
+100,"39 features drifted: ['Header_Length', 'Protocol Type', 'Time_To_Live', 'Rate', 'fin_flag_number']",True,drifted
+200,"39 features drifted: ['Header_Length', 'Protocol Type', 'Time_To_Live', 'Rate', 'fin_flag_number']",True,drifted
+300,"39 features drifted: ['Header_Length', 'Protocol Type', 'Time_To_Live', 'Rate', 'fin_flag_number']",True,drifted
+400,"39 features drifted: ['Header_Length', 'Protocol Type', 'Time_To_Live', 'Rate', 'fin_flag_number']",True,drifted
+500,"39 features drifted: ['Header_Length', 'Protocol Type', 'Time_To_Live', 'Rate', 'fin_flag_number']",True,drifted

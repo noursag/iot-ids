@@ -1,0 +1,7 @@
+{
+  "model": "LogisticRegression",
+  "macro_f1": 0.4104,
+  "weighted_f1": 0.5733,
+  "benign_fpr": 0.5413,
+  "attack_recall": 0.4864
+}

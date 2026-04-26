@@ -1,0 +1,7 @@
+{
+  "model": "RandomForest",
+  "macro_f1": 0.6149,
+  "weighted_f1": 0.7908,
+  "benign_fpr": 0.2671,
+  "attack_recall": 0.6652
+}

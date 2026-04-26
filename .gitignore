@@ -1,0 +1,17 @@
+# Data
+data/raw/
+data/processed/
+
+# Models
+models/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Env
+esibml/
+venv/
+
+# VS Code
+.vscode/
